@@ -5,46 +5,62 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Neva — Gizlilik Politikası</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; max-width: 720px; margin: 40px auto; padding: 0 24px; color: #1a1a2e; line-height: 1.7; }
-    h1 { font-size: 28px; color: #6D28D9; margin-bottom: 4px; }
-    h2 { font-size: 18px; color: #1a1a2e; margin-top: 32px; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; max-width: 720px; margin: 40px auto; padding: 0 24px; color: #16130F; line-height: 1.7; }
+    h1 { font-size: 28px; color: #3F6B4E; margin-bottom: 4px; }
+    h2 { font-size: 18px; color: #16130F; margin-top: 32px; }
     p, li { font-size: 15px; color: #333; }
     ul { padding-left: 20px; }
     .meta { font-size: 13px; color: #888; margin-bottom: 40px; }
-    a { color: #6D28D9; }
+    a { color: #3F6B4E; }
     footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid #eee; font-size: 13px; color: #aaa; }
   </style>
 </head>
 <body>
 
 <h1>Neva Gizlilik Politikası</h1>
-<p class="meta">Son güncelleme: 10 Aralık 2026</p>
+<p class="meta">Son güncelleme: 22 Aralık 2026</p>
 
 <p>Neva uygulamasını ("Uygulama") kullandığınız için teşekkür ederiz. Bu gizlilik politikası, hangi kişisel verileri topladığımızı, nasıl kullandığımızı ve koruduğumuzu açıklamaktadır.</p>
 
 <h2>1. Topladığımız Veriler</h2>
 <ul>
-  <li><strong>Hesap bilgileri:</strong> Ad soyad, e-posta adresi (kayıt sırasında).</li>
-  <li><strong>Konum verisi:</strong> Yakınındaki salonları listelemek için yalnızca uygulama açıkken ve izin verdiğinizde kullanılır. Sunucularımızda saklanmaz.</li>
-  <li><strong>Randevu verileri:</strong> Seçtiğiniz salon, hizmet, tarih ve saat bilgileri.</li>
-  <li><strong>Bildirim token'ı:</strong> Randevu onay/iptal bildirimlerini iletmek için cihazınıza özgü Expo push token'ı.</li>
+  <li><strong>Hesap bilgileri:</strong> Ad soyad, e-posta, telefon numarası, cinsiyet tercihi, uygulama dili ve eklerseniz profil fotoğrafı.</li>
+  <li><strong>Randevu bilgileri:</strong> Salon, hizmet, uzman, tarih, saat, yazdığınız not, iptal ve değişiklik nedenleri.</li>
+  <li><strong>Yorum ve sadakat kartı:</strong> Verdiğiniz puan, yazdığınız yorum ve salondaki sadakat kartı sayınız.</li>
+  <li><strong>Konum:</strong> Yakındaki salonları göstermek için, yalnızca uygulama açıkken ve izin verirseniz kullanılır. Müşterinin konumu hesabına kaydedilmez.</li>
+  <li><strong>Bildirim adresi:</strong> Randevu bildirimlerini iletmek için cihazınıza ait bildirim kodu (push token).</li>
+  <li><strong>Kullanım ve hata kayıtları:</strong> Uygulamanın açılması, salon sayfasının görüntülenmesi gibi olaylar; hata oluşursa cihaz modeli, sürüm ve hata bilgisi.</li>
+  <li><strong>Salon sahipleri:</strong> Salonun adı, adresi, konumu, fotoğrafları, hizmetleri, uzmanları; salonun kaydettiği müşteri, not ve gider bilgileri; sahiplik doğrulama kayıtları.</li>
 </ul>
+<p>Fotoğraf, yalnızca siz seçtiğinizde veya çektiğinizde alınır; uygulama galerinizin tamamına erişmez. Takvim izni, siz isterseniz randevuyu telefonunuzun takvimine eklemek içindir.</p>
 
 <h2>2. Verilerin Kullanım Amacı</h2>
 <ul>
   <li>Randevu oluşturma, onaylama ve yönetme.</li>
   <li>Randevu hatırlatma ve durum bildirimleri gönderme.</li>
-  <li>Kullanıcı kimlik doğrulama ve hesap güvenliği.</li>
-  <li>Yakın salon önerisi (konum).</li>
+  <li>Kimlik doğrulama ve hesap güvenliği.</li>
+  <li>Yakındaki salonları gösterme.</li>
+  <li>Hataları bulma ve uygulamayı iyileştirme.</li>
 </ul>
 
 <h2>3. Veri Paylaşımı</h2>
-<p>Kişisel verileriniz üçüncü taraflarla satılmaz veya reklam amaçlı kullanılmaz. Veriler yalnızca şu durumlarda paylaşılır:</p>
+<p>Kişisel verileriniz satılmaz. Uygulamada reklam yoktur ve verileriniz reklam için kullanılmaz. Veriler şu durumlarda paylaşılır:</p>
 <ul>
-  <li><strong>Randevu aldığınız salon:</strong> İsim, tarih ve hizmet bilgisi salona iletilir.</li>
-  <li><strong>Altyapı sağlayıcıları:</strong> Supabase (veri tabanı), Clerk (kimlik doğrulama), Expo (push bildirim altyapısı). Bu sağlayıcılar kendi gizlilik politikaları kapsamında hareket eder.</li>
-  <li><strong>Yasal zorunluluk:</strong> Yalnızca yasal mercilerin yazılı talebi üzerine.</li>
+  <li><strong>Randevu aldığınız salon:</strong> Adınız, telefonunuz, randevu bilgileriniz ve notunuz salona iletilir. Yorumunuz herkese açıktır.</li>
+  <li><strong>Hizmet sağlayıcılarımız</strong> (uygulamanın çalışması için verileri işlerler):
+    <ul>
+      <li>Supabase: veri tabanı ve dosyalar (Frankfurt, Almanya)</li>
+      <li>Clerk: giriş ve hesap güvenliği</li>
+      <li>Google: harita, yakındaki salonlar, bildirim iletimi ve isterseniz Google ile giriş</li>
+      <li>Expo: bildirim iletimi ve uygulama güncellemeleri</li>
+      <li>Sentry: hata kayıtları</li>
+      <li>Anthropic: yorum özeti ve stil önerisi özelliklerinde yalnızca yorum metni veya yazdığınız istek; adınız eklenmez</li>
+      <li>Twilio: salon sahibinin telefon doğrulaması kullanıldığında telefon numarası</li>
+    </ul>
+  </li>
+  <li><strong>Yasal zorunluluk:</strong> Yetkili mercilerin hukuka uygun talebi üzerine.</li>
 </ul>
+<p>Bu sağlayıcıların sunucuları Türkiye dışında olabilir; bu durumda verileriniz yurt dışında işlenir.</p>
 
 <h2>4. Google İşletme Profili Verileri</h2>
 <p>Salon sahipleri, salonlarının gerçekten kendilerine ait olduğunu kanıtlamak için Google hesaplarıyla doğrulama yapmayı seçebilir. Bu özellik isteğe bağlıdır ve yalnızca salon sahibinin Google'ın izin ekranında açıkça onay vermesiyle çalışır.</p>
@@ -60,8 +76,15 @@
 <h2>5. Veri Güvenliği</h2>
 <p>Tüm veriler HTTPS üzerinden aktarılır. Supabase altyapısında Row Level Security (RLS) politikaları ile her kullanıcı yalnızca kendi verilerine erişebilir.</p>
 
-<h2>6. Veri Saklama</h2>
-<p>Hesabınızı sildiğinizde kişisel verileriniz (isim, e-posta, randevular) 30 gün içinde kalıcı olarak silinir. Hesap silme talebi için: <a href="mailto:destek@nevaapp.co">destek@nevaapp.co</a></p>
+<h2 id="hesap-silme">6. Veri Saklama ve Hesap Silme</h2>
+<p>Verileriniz hesabınız açık olduğu sürece saklanır. Neva hesabınızı iki yolla silebilirsiniz:</p>
+<ul>
+  <li><strong>Uygulamadan (müşteri hesabı):</strong> Hesabım sayfasını açın, en alttaki hesap silme seçeneğine dokunun ve onaylayın.</li>
+  <li><strong>E-postayla (müşteri ve salon sahibi):</strong> Kayıtlı e-posta adresinizden <a href="mailto:info@nevaapp.co?subject=Hesap%20silme%20talebi">info@nevaapp.co</a> adresine "Hesap silme talebi" yazın. Uygulamayı kaldırmış olsanız da geçerlidir. Talep en geç 30 gün içinde sonuçlandırılır.</li>
+</ul>
+<p>Salon sahibi hesapları uygulamadan doğrudan silinmez; açık randevuların müşterilerine haber verilebilmesi için talep e-postayla alınır.</p>
+<p><strong>Silinenler:</strong> Ad, e-posta, telefon, cinsiyet, bildirim kodu, profil fotoğrafı, yorumlar, sadakat kartları ve salonun hakkınızda tuttuğu saç ve tercih notları. Gelecek randevularınız iptal edilir.</p>
+<p><strong>Kimliksiz kalanlar:</strong> Geçmiş randevuların tarih, saat ve hizmet bilgisi ile kullanım kayıtları, hesabınızla bağı koparılarak saklanır. Salonun kendi müşteri rehberine elle yazdığı kayıtlar o salona aittir; silinmesini salondan veya bizden isteyebilirsiniz.</p>
 
 <h2>7. Kullanıcı Hakları</h2>
 <p>Türk Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında şu haklara sahipsiniz:</p>
@@ -71,7 +94,7 @@
   <li>Verilerinizin silinmesini talep etme.</li>
   <li>İşlemeye itiraz etme.</li>
 </ul>
-<p>Talepleriniz için: <a href="mailto:destek@nevaapp.co">destek@nevaapp.co</a></p>
+<p>Talepleriniz için: <a href="mailto:info@nevaapp.co">info@nevaapp.co</a></p>
 
 <h2>8. Çerezler</h2>
 <p>Mobil uygulama çerez kullanmaz. Oturum yönetimi AsyncStorage ile cihazınızda yerel olarak gerçekleştirilir.</p>
@@ -83,7 +106,7 @@
 <p>Bu politika güncellendiğinde uygulama içi bildirim veya e-posta ile haberdar edilirsiniz. Güncel sürüm her zaman bu sayfada yayımlanır.</p>
 
 <h2>11. İletişim</h2>
-<p>Sorularınız için: <a href="mailto:destek@nevaapp.co">destek@nevaapp.co</a></p>
+<p>Sorularınız için: <a href="mailto:info@nevaapp.co">info@nevaapp.co</a></p>
 
 <footer>
   © 2026 Neva. Tüm hakları saklıdır. · co.nevaapp.neva
