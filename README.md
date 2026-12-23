@@ -1,2 +1,2 @@
 # neva-legal
-Neva uygulaması yasal belgeler — Gizlilik Politikası
+Meruva (eski adıyla Neva) uygulaması yasal belgeler — Gizlilik Politikası
